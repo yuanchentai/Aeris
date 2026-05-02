@@ -1,0 +1,70 @@
+{
+  "id": "prod-elaria-headphones",
+  "name": "Elaria 无线降噪耳机",
+  "descriptionHtml": "<p>双单元声学结构，支持多设备切换。以下为示意文案，用于满足商品描述区域展示需求。</p><ul><li>最长 32 小时续航</li><li>蓝牙 5.3</li><li>可折叠收纳</li></ul>",
+  "colors": [
+    { "id": "c-black", "label": "曜石黑", "dimension": "color" },
+    { "id": "c-silver", "label": "冰川银", "dimension": "color" },
+    { "id": "c-blue", "label": "深海蓝", "dimension": "color" }
+  ],
+  "sizes": [
+    { "id": "s-standard", "label": "标准版", "dimension": "size" },
+    { "id": "s-pro", "label": "Pro 套装（含收纳盒）", "dimension": "size" }
+  ],
+  "skus": [
+    {
+      "id": "sku-black-std",
+      "colorId": "c-black",
+      "sizeId": "s-standard",
+      "priceCents": 129900,
+      "currency": "CNY",
+      "stock": 12,
+      "imageUrl": "https://picsum.photos/seed/eh-black/800/800"
+    },
+    {
+      "id": "sku-black-pro",
+      "colorId": "c-black",
+      "sizeId": "s-pro",
+      "priceCents": 149900,
+      "currency": "CNY",
+      "stock": 3,
+      "imageUrl": "https://picsum.photos/seed/eh-black-pro/800/800"
+    },
+    {
+      "id": "sku-silver-std",
+      "colorId": "c-silver",
+      "sizeId": "s-standard",
+      "priceCents": 129900,
+      "currency": "CNY",
+      "stock": 0,
+      "imageUrl": "https://picsum.photos/seed/eh-silver/800/800"
+    },
+    {
+      "id": "sku-silver-pro",
+      "colorId": "c-silver",
+      "sizeId": "s-pro",
+      "priceCents": 149900,
+      "currency": "CNY",
+      "stock": 8,
+      "imageUrl": "https://picsum.photos/seed/eh-silver-pro/800/800"
+    },
+    {
+      "id": "sku-blue-std",
+      "colorId": "c-blue",
+      "sizeId": "s-standard",
+      "priceCents": 134900,
+      "currency": "CNY",
+      "stock": 20,
+      "imageUrl": "https://picsum.photos/seed/eh-blue/800/800"
+    },
+    {
+      "id": "sku-blue-pro",
+      "colorId": "c-blue",
+      "sizeId": "s-pro",
+      "priceCents": 154900,
+      "currency": "CNY",
+      "stock": 1,
+      "imageUrl": "https://picsum.photos/seed/eh-blue-pro/800/800"
+    }
+  ]
+}
